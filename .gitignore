@@ -1,0 +1,13 @@
+.env
+.cache/
+masterfile/backups/
+masterfile/masterfile.xlsx
+masterfile/reference_training_guide.docx
+sample_pdfs/*.pdf
+!sample_pdfs/.gitkeep
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+*.log
